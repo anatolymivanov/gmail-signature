@@ -1,0 +1,20 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Anatoly Ivanov
+N:Ivanov;Anatoly;;;
+TITLE:Enterprise SEO\, content strategy and AI search visibility.
+EMAIL;TYPE=INTERNET:work.anatoly.m.ivanov@gmail.com
+TEL;TYPE=CELL:+34684174502
+URL:https://www.linkedin.com/in/anatolymivanov/
+item1.URL:https://www.linkedin.com/in/anatolymivanov/
+item1.X-ABLabel:LinkedIn
+item2.URL:https://www.upwork.com/freelancers/anatolymivanov
+item2.X-ABLabel:Upwork
+item3.URL:https://wa.me/34684174502
+item3.X-ABLabel:WhatsApp
+item4.URL:https://calendar.app.google/24siUhwq4h1z4yCD8
+item4.X-ABLabel:Meeting
+NOTE:Enterprise SEO\, content strategy and AI search visibility.
+PHOTO;VALUE=URI:https://cdn.jsdelivr.net/gh/anatolymivanov/gmail-signature@main/anatoly-avatar-180-v2.png
+CATEGORIES:Work
+END:VCARD
